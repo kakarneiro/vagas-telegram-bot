@@ -1,14 +1,6 @@
 [
 {
 "t": "2026-09-15T04:59:19.326751+00:00",
-"title": "Analista de Dados (509799)",
-"company": "Peopleware Tecnologia",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/analista-de-dados-509799-at-peopleware-tecnologia-4466143992"
-},
-{
-"t": "2026-09-15T04:59:19.326751+00:00",
 "title": "Suporte Técnico Interno - SP",
 "company": "HBL Soluções em Impressões e Cópias de Documentos Ltda",
 "location": "São Bernardo do Campo, SP",
@@ -3198,5 +3190,13 @@
 "location": "DIEBOLD-SP",
 "source": "Catho",
 "url": "https://www.catho.com.br/vagas/estagio-desenvolvimento-de-sistemas-de-teste-manaus-am/39453083"
+},
+{
+"t": "2026-11-29T04:50:28.141735+00:00",
+"title": "Software Engineer - Project Creation",
+"company": "Alignerr",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/software-engineer-project-creation-at-alignerr-4494470697"
 }
 ]
