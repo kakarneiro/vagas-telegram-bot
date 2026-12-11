@@ -1,61 +1,5 @@
 [
 {
-"t": "2026-09-19T01:10:41.877490+00:00",
-"title": "Engenheiro(a) de Software Backend - Júnior",
-"company": "Equifax",
-"location": "Barueri, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/engenheiro-a-de-software-backend-j%C3%BAnior-at-equifax-4468040436"
-},
-{
-"t": "2026-09-19T01:10:41.877490+00:00",
-"title": "Estagiário(a) de QA",
-"company": "Cinemark Brasil",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-a-de-qa-at-cinemark-brasil-4466940233"
-},
-{
-"t": "2026-09-19T01:10:41.877490+00:00",
-"title": "Engenheiro de Dados Júnior",
-"company": "YSSY",
-"location": "Barueri, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/engenheiro-de-dados-j%C3%BAnior-at-yssy-4468046385"
-},
-{
-"t": "2026-09-19T01:10:41.877490+00:00",
-"title": "Analista de Dados",
-"company": "Gradus",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/analista-de-dados-at-gradus-4468044269"
-},
-{
-"t": "2026-09-19T01:10:41.877490+00:00",
-"title": "Analista de Suporte de TI Jr",
-"company": "YSSY",
-"location": "Barueri, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/analista-de-suporte-de-ti-jr-at-yssy-4468049306"
-},
-{
-"t": "2026-09-19T05:53:50.244241+00:00",
-"title": "ENGENHARIA DE SOFTWARE .NET JR - JURIDICO E ASSUNTOS CORPORATIVOS (VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA) Smart",
-"company": "Itaú Unibanco",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/engenharia-de-software-net-jr-juridico-e-assuntos-corporativos-vaga-exclusiva-para-pessoas-com-defici%C3%AAncia-smart-at-ita%C3%BA-unibanco-4469502184"
-},
-{
-"t": "2026-09-19T05:53:50.244241+00:00",
-"title": "ANALISTA DE DADOS",
-"company": "G4F",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/analista-de-dados-at-g4f-4468054676"
-},
-{
 "t": "2026-09-19T05:53:50.244241+00:00",
 "title": "Engenheiro de Dados / GCP ( 67884 | 205835-1)",
 "company": "EVT",
@@ -3198,5 +3142,61 @@
 "location": "",
 "source": "InfoJobs",
 "url": "https://www.infojobs.com.br/vaga-de-estagiario-ti-em-rio-janeiro__12288474.aspx"
+},
+{
+"t": "2026-12-11T04:24:33.177335+00:00",
+"title": "Intern - Cloud Platform Engineer",
+"company": "Docusign",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/intern-cloud-platform-engineer-at-docusign-4499789193"
+},
+{
+"t": "2026-12-11T04:24:33.177335+00:00",
+"title": "Estágio em Aplicação de Sistemas Ferroviários (ICC)",
+"company": "Alstom",
+"location": "São Paulo e Região",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-aplica%C3%A7%C3%A3o-de-sistemas-ferrovi%C3%A1rios-icc-at-alstom-4493448950"
+},
+{
+"t": "2026-12-11T04:24:33.177335+00:00",
+"title": "Assistente de Desenvolvimento (Python e Angular) - Exclusiva PCD - Híbrido",
+"company": "Accenture Brasil",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/assistente-de-desenvolvimento-python-e-angular-exclusiva-pcd-h%C3%ADbrido-at-accenture-brasil-4499778325"
+},
+{
+"t": "2026-12-11T04:24:33.177335+00:00",
+"title": "Software Engineer - Project Creation",
+"company": "Alignerr",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/software-engineer-project-creation-at-alignerr-4501097438"
+},
+{
+"t": "2026-12-11T04:24:33.177335+00:00",
+"title": "Estagiário(a) em Suprimentos | Tecnologia da Informação (TI)",
+"company": "Louis Dreyfus Company",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-a-em-suprimentos-tecnologia-da-informa%C3%A7%C3%A3o-ti-at-louis-dreyfus-company-4498785875"
+},
+{
+"t": "2026-12-11T04:24:33.177335+00:00",
+"title": "Desenvolvedor(a) de Soluções com IA (71537)",
+"company": "EVT",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-de-solu%C3%A7%C3%B5es-com-ia-71537-at-evt-it-4499787296"
+},
+{
+"t": "2026-12-11T04:24:33.177335+00:00",
+"title": "Back End Developer (AI Infrastructure)",
+"company": "Alignerr",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/back-end-developer-ai-infrastructure-at-alignerr-4501097446"
 }
 ]
