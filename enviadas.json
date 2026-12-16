@@ -1,14 +1,6 @@
 [
 {
 "t": "2026-09-23T04:36:27.572082+00:00",
-"title": "Estagiário na área de TI",
-"company": "Jobbol",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-na-%C3%A1rea-de-ti-at-jobbol-4470663727"
-},
-{
-"t": "2026-09-23T04:36:27.572082+00:00",
 "title": "Vox - Analista de Sistemas Jr",
 "company": "Vox",
 "location": "São Paulo e Região",
@@ -3198,5 +3190,13 @@
 "location": "",
 "source": "InfoJobs",
 "url": "https://www.infojobs.com.br/vaga-de-estagiarioa-pesquisa-desenvolvimento-pd-itamontemg-em-minas-gerais__12304217.aspx"
+},
+{
+"t": "2026-12-16T19:42:36.487639+00:00",
+"title": "INTERCÂMBIO DE ESTÁGIO EM SUPORTE AO APRENDIZADO E DESENVOLVIMENTO DE TALENTOS E",
+"company": "Ontem",
+"location": "",
+"source": "InfoJobs",
+"url": "https://www.infojobs.com.br/vaga-de-intercambio-estagio-suporte-ao-aprendizado-em-sao-paulo__12311871.aspx"
 }
 ]
