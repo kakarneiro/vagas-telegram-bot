@@ -1,22 +1,6 @@
 [
 {
 "t": "2026-09-23T04:36:27.572082+00:00",
-"title": "Vox - Analista de Sistemas Jr",
-"company": "Vox",
-"location": "São Paulo e Região",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/vox-analista-de-sistemas-jr-at-vox-4468942945"
-},
-{
-"t": "2026-09-23T04:36:27.572082+00:00",
-"title": "CONSULTOR TÉCNICO SALESFORCE | DESENVOLVEDOR",
-"company": "Revna",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/consultor-t%C3%A9cnico-salesforce-desenvolvedor-at-revna-4470665085"
-},
-{
-"t": "2026-09-23T04:36:27.572082+00:00",
 "title": "Data & Analytics Spec I (Python)",
 "company": "Santander Brasil",
 "location": "São Paulo, SP",
@@ -3198,5 +3182,21 @@
 "location": "",
 "source": "InfoJobs",
 "url": "https://www.infojobs.com.br/vaga-de-intercambio-estagio-suporte-ao-aprendizado-em-sao-paulo__12311871.aspx"
+},
+{
+"t": "2026-12-17T01:05:58.665044+00:00",
+"title": "Pessoa Desenvolvedora ServiceNow PL",
+"company": "Bradesco",
+"location": "Barueri, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/pessoa-desenvolvedora-servicenow-pl-at-banco-bradesco-4503296694"
+},
+{
+"t": "2026-12-17T01:05:58.665044+00:00",
+"title": "Pessoa Desenvolvedora Service Now PL",
+"company": "Bradesco",
+"location": "Osasco, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/pessoa-desenvolvedora-service-now-pl-at-banco-bradesco-4503297741"
 }
 ]
