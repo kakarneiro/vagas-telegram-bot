@@ -1,53 +1,5 @@
 [
 {
-"t": "2026-09-24T02:03:34.567274+00:00",
-"title": "Analista de Sistemas Júnior",
-"company": "Jobbol",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/analista-de-sistemas-j%C3%BAnior-at-jobbol-4471168568"
-},
-{
-"t": "2026-09-24T02:03:34.567274+00:00",
-"title": "Engenheiro de Dados",
-"company": "Jobbol",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/engenheiro-de-dados-at-jobbol-4471176443"
-},
-{
-"t": "2026-09-24T02:03:34.567274+00:00",
-"title": "Engenheiro de Dados PL",
-"company": "MetLife",
-"location": "São Paulo e Região",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/engenheiro-de-dados-pl-at-metlife-4469623804"
-},
-{
-"t": "2026-09-24T02:03:34.567274+00:00",
-"title": "Estagiário na área de TI",
-"company": "Jobbol",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-na-%C3%A1rea-de-ti-at-jobbol-4471180297"
-},
-{
-"t": "2026-09-24T02:03:34.567274+00:00",
-"title": "Auxiliar Técnico em Sistemas Eletrônicos",
-"company": "Santiferr - Solutions & Safety to People",
-"location": "Barueri, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/auxiliar-t%C3%A9cnico-em-sistemas-eletr%C3%B4nicos-at-santiferr-solutions-safety-to-people-4471166292"
-},
-{
-"t": "2026-09-24T12:52:06.686192+00:00",
-"title": "Estagio Area De TI",
-"company": "Hoje",
-"location": "",
-"source": "InfoJobs",
-"url": "https://www.infojobs.com.br/vaga-de-estagio-area-ti-em-santa-catarina__12050295.aspx"
-},
-{
 "t": "2026-09-24T17:36:45.878007+00:00",
 "title": "Analista de Suporte Júnior - ITSM",
 "company": "POPULOS Tecnologia",
@@ -3198,5 +3150,53 @@
 "location": "IEL SP",
 "source": "Catho",
 "url": "https://www.catho.com.br/vagas/estagio-tecnologia-da-informacao/39794371"
+},
+{
+"t": "2026-12-23T01:05:41.773815+00:00",
+"title": "Desenvolvedor Full Stack- São Paulo",
+"company": "Centro Universitário São Camilo",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/desenvolvedor-full-stack-s%C3%A3o-paulo-at-centro-universit%C3%A1rio-s%C3%A3o-camilo-4505613224"
+},
+{
+"t": "2026-12-23T01:05:41.773815+00:00",
+"title": "Sitecore Developer - Remote Work | REF#312506",
+"company": "BairesDev",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/sitecore-developer-remote-work-ref%23312506-at-bairesdev-4500094268"
+},
+{
+"t": "2026-12-23T01:05:41.773815+00:00",
+"title": "Salesforce Developer (Service Cloud) - Remote Work | REF#312674",
+"company": "BairesDev",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/salesforce-developer-service-cloud-remote-work-ref%23312674-at-bairesdev-4500079686"
+},
+{
+"t": "2026-12-23T01:05:41.773815+00:00",
+"title": "Data Engineer Specialist - Estratégia de IA",
+"company": "Bradesco",
+"location": "Osasco, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/data-engineer-specialist-estrat%C3%A9gia-de-ia-at-banco-bradesco-4505607026"
+},
+{
+"t": "2026-12-23T01:05:41.773815+00:00",
+"title": "Software Engineer, Marketing AI & Automation",
+"company": "TRM Labs",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/software-engineer-marketing-ai-automation-at-trm-labs-4505607038"
+},
+{
+"t": "2026-12-23T01:05:41.773815+00:00",
+"title": "Analista de Infraestrutura Cloud Jr",
+"company": "Ingram Micro",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/analista-de-infraestrutura-cloud-jr-at-ingram-micro-4504622649"
 }
 ]
