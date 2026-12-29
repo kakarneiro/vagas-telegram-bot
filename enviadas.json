@@ -1,22 +1,6 @@
 [
 {
 "t": "2026-09-25T01:43:08.950800+00:00",
-"title": "Engenheiro de dados (Vaga para Pessoas com Deficiência - PCD)",
-"company": "Avanade",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/engenheiro-de-dados-vaga-para-pessoas-com-defici%C3%AAncia-pcd-at-avanade-4451051582"
-},
-{
-"t": "2026-09-25T01:43:08.950800+00:00",
-"title": "Desenvolvedor(a) de Automação",
-"company": "BTG Pactual",
-"location": "São Paulo, SP",
-"source": "LinkedIn",
-"url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-de-automa%C3%A7%C3%A3o-at-btg-pactual-4445280447"
-},
-{
-"t": "2026-09-25T01:43:08.950800+00:00",
 "title": "Back End Developer (AI Infrastructure)",
 "company": "Alignerr",
 "location": "São Paulo, SP",
@@ -3198,5 +3182,21 @@
 "location": "",
 "source": "InfoJobs",
 "url": "https://www.infojobs.com.br/vaga-de-estagiarioa-infraestrutura-ti-em-pernambuco__12334338.aspx"
+},
+{
+"t": "2026-12-29T04:07:06.223645+00:00",
+"title": "Auxiliar de Suporte Técnico - Folguista",
+"company": "Seal Sistemas e Tecnologia",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/auxiliar-de-suporte-t%C3%A9cnico-folguista-at-seal-sistemas-e-tecnologia-4506884725"
+},
+{
+"t": "2026-12-29T04:07:06.223645+00:00",
+"title": "Analista de Suporte Técnico",
+"company": "PersonalGlobal",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/analista-de-suporte-t%C3%A9cnico-at-personalglobal-4506879946"
 }
 ]
