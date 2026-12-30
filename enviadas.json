@@ -1,21 +1,5 @@
 [
 {
-"t": "2026-09-25T17:05:35.841156+00:00",
-"title": "Estágio Em Desenvolvimento Organizacional",
-"company": "Hoje",
-"location": "",
-"source": "InfoJobs",
-"url": "https://www.infojobs.com.br/vaga-de-estagio-desenvolvimento-organizacional-em-sao-paulo__12055023.aspx"
-},
-{
-"t": "2026-09-25T23:21:25.744560+00:00",
-"title": "Estágio Tecnologia Da Informação",
-"company": "Hoje",
-"location": "",
-"source": "InfoJobs",
-"url": "https://www.infojobs.com.br/vaga-de-estagio-tecnologia-da-informacao-em-rio-janeiro__12057569.aspx"
-},
-{
 "t": "2026-09-26T01:43:35.576725+00:00",
 "title": "Analista de Desenvolvimento Jr",
 "company": "Digisystem",
@@ -3198,5 +3182,21 @@
 "location": "",
 "source": "InfoJobs",
 "url": "https://www.infojobs.com.br/vaga-de-estagio-ti-devops-em-minas-gerais__12335487.aspx"
+},
+{
+"t": "2026-12-30T01:20:49.805775+00:00",
+"title": "Desenvolvedor(a) de Software Jr/Pleno | Cloud AWS",
+"company": "Reply",
+"location": "São Paulo e Região",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-de-software-jr-pleno-cloud-aws-at-reply-4506291048"
+},
+{
+"t": "2026-12-30T01:20:49.805775+00:00",
+"title": "Desenvolvedor Back-End Pl | .NET",
+"company": "Webmotors",
+"location": "São Paulo, SP",
+"source": "LinkedIn",
+"url": "https://br.linkedin.com/jobs/view/desenvolvedor-back-end-pl-net-at-webmotors-4506259772"
 }
 ]
